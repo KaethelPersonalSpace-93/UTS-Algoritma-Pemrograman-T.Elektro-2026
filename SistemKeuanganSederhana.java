@@ -32,9 +32,21 @@ public class SistemKeuanganSederhana {
             else if (saldo > awal / 4) System.out.println("BAHAYAAA");
             else {
                 System.out.println("M-Banking TERKUNCI, isi dulu mas saldonya");
-                if (!ya("Buka kunci M-Banking?")) break;
-                saldo += angka("Masukkan nominal pemasukan: Rp ");
-                if (saldo <= awal / 4) { System.out.println("Saldo masih kurang, tetap terkunci"); break; }
+                boolean terkunci = true;
+                while (terkunci) {
+                    System.out.println("Menunggu 2 jam sebelum menanyakan pembukaan kunci...");
+                    Thread.sleep(2L * 60 * 60 * 1000);
+                    if (!ya("Apakah ingin membuka kunci M-Banking?")) continue;
+
+                    saldo += angka("Masukkan nominal pemasukan: Rp ");
+                    System.out.println("Saldo sekarang: Rp " + saldo);
+                    if (saldo > awal / 4) {
+                        System.out.println("M-Banking TERBUKA");
+                        terkunci = false;
+                    } else {
+                        System.out.println("Saldo masih kurang, M-Banking tetap terkunci");
+                    }
+                }
             }
 
             System.out.println("Primer: Rp " + primer + " | Darurat: Rp " + darurat + " | Lainnya: Rp " + lain);

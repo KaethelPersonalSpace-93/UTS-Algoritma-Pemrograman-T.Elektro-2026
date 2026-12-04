@@ -11,4 +11,33 @@ Sistem ini bekerja dalam bentuk widget dan akan memproses perhitungan dengan mem
 Kekurangan dari sistem ini adalah penggunaan input manual yang rawan human error dan sistem penguncian aplikasi m-banking yang masih bisa dicurangi pengguna. Selain kekurangan-kekuranagan tersebut, sistem ini diharapkan dapat membantu para mahasiswa rantau yang benar-benar perlu mengelola keuangannya dengan baik dan terstruktur. 
 
 # Algoritma
+1.	Mulai.
+2.	Masukkan saldo awal.
+3.	Tanya apakah ada perubahan saldo.
+
+		•	Jika ada, maka lanjutkan program ke langkah keempat.
+ 		•	Jika tidak ada, maka hentikan program selama 10 menit dan ulangi langkah ketiga.
+  
+5.	Masukkan besar perubahan saldo.
+6.	Tanya apakah perubahan termasuk pengeluaran.
+
+		•	Jika iya, maka saldo akan dikurangi besar perubahan lalu tanya apakah termasuk kebutuhan primer atau dana darurat. 
+  			o	Jika merupakan kebutuhan primer, maka tambahkan besar perubahan ke total kebutuhan primer yang dikeluarkan dan lanjutkan ke langkah keenam.
+  			o	Jika merupakan dana darurat, maka tambahkan besar perubahan ke total dana darurat yang dikeluarkan dan lanjutkan ke langkah keenam.
+  			o	Jika bukan merupakan kebutuhan primer maupun dana darurat, maka tambahkan besar perubahan ke total pengeluaran lainnya dan lanjutkan ke langkah keenam.
+		•	Jika tidak, maka tambahkan besar perubahan ke saldo dan lanjutkan ke langkah ketujuh.
+  
+8.	Tampilkan pesan sesuai perhitungan keuangan.
+
+		•	Jika saldo lebih besar dari 75% saldo awal, maka tampilkan pesan “aman” dan lanjutkan ke langkah ketujuh.
+		•	Jika saldo lebih besar dari 50% saldo awal, maka tampilkan pesan “mulai berhemat” dan lanjutkan ke langkah ketujuh.
+		•	Jika saldo lebih besar dari 25 % saldo awal, maka tampilkan pesan “bahaya” dan lanjutkan ke langkah ketujuh.
+		•	Jika saldo tidak memenuhi ketiga kondisi sebelumnya, maka m-banking akan terkunci. Tunggu 2 jam dan tanya apakah ingin membuka kunci.
+			o	Jika iya, maka minta masukan tambahan saldo.
+  						Jika total saldo setelah ditambahkan lebih dari 25% saldo awal, maka buka kuncinya dan ulangi langkah ketiga.
+  						Jika total saldo setelah ditambahkan tidak lebih dari 25% saldo awal, maka m-banking akan tetap terkunci dan program menunggu 2 jam sebelum menanyakan kembali.
+  			o	Jika tidak, program akan menunggu 2 jam sebelum menanyakan kembali.
+    
+10.	Tampilkan total kebutuuhan primer, total dana darurat, total pengeluaran lainnya, total saldo awal, total saldo akhir, dan pesan “yey salam hemat!”.
+11.	Selesai.
 

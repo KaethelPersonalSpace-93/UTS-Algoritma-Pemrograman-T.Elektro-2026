@@ -41,3 +41,5 @@ Kekurangan dari sistem ini adalah penggunaan input manual yang rawan human error
 7.	Tampilkan total kebutuuhan primer, total dana darurat, total pengeluaran lainnya, total saldo awal, total saldo akhir, dan pesan “yey salam hemat!”.
 8.	Selesai.
 
+# Flowchart
+<img width="975" height="1346" alt="image" src="https://github.com/user-attachments/assets/62c46d05-7d92-4256-84fb-a290d8f96b13" />
